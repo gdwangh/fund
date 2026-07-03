@@ -1,0 +1,15 @@
+{
+  "name": "Python Dev Container",
+  // 指定基础镜像，这里使用官方提供的 Python 3.11 开发容器镜像
+  "image": "mcr.microsoft.com/devcontainers/python:3.11",
+  // 指定容器创建后要运行的命令，比如安装依赖
+  "onCreateCommand": "pip install -r requirements.txt",
+  // 为 VS Code 定制一些设置，比如安装插件
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python"
+      ]
+    }
+  }
+}
